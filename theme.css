@@ -1,0 +1,281 @@
+/* Theme Variables */
+
+/* Light Theme (Default) */
+body {
+    --primary-color: #2563eb;
+    --secondary-color: #64748b;
+    --accent-color: #f43f5e;
+    --text-color: #1e293b;
+    --light-text: #64748b;
+    --bg-light: #f3f4f6;
+    --border-color: #e0e7ef;
+    --bg-primary: #f8fafc;
+    --card-bg: rgba(255,255,255,0.85);
+    --header-bg: linear-gradient(135deg, #2563eb 0%, #f43f5e 100%);
+    --shadow-light: 0 2px 8px rgba(37, 99, 235, 0.08);
+    --shadow-medium: 0 8px 32px rgba(37, 99, 235, 0.12);
+    --shadow-heavy: 0 16px 64px rgba(37, 99, 235, 0.18);
+    --glass-blur: blur(12px);
+    --radius: 18px;
+    --font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}
+
+.theme-btn {
+    background: none;
+    border: 2px solid currentColor;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 8px 12px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.theme-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.theme-btn:active {
+    transform: scale(0.95);
+}
+
+/* Body background transition */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Header theme */
+.header {
+    background: var(--header-bg);
+    color: white;
+    box-shadow: var(--shadow-medium);
+    border-radius: var(--radius);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    margin: 16px auto 24px auto;
+    padding: 0 32px;
+    max-width: 1200px;
+}
+
+/* Main content theme */
+.main-content {
+    background-color: var(--bg-light);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-light);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    padding: 32px 24px;
+    margin: 0 auto 32px auto;
+    max-width: 1200px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+    .main-content {
+        padding: 10px;
+        border-radius: 12px;
+        max-width: 100%;
+    }
+    .header {
+        padding: 0 10px;
+        max-width: 100%;
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-content {
+        padding: 5px;
+        border-radius: 8px;
+        max-width: 100%;
+    }
+    .header {
+        padding: 0 5px;
+        max-width: 100%;
+        border-radius: 8px;
+        font-size: 1rem;
+    }
+    .featured-article img {
+        width: 100%;
+        height: auto;
+        min-width: 0;
+        max-width: 100%;
+    }
+    .featured-content {
+        padding: 10px;
+    }
+}
+}
+
+/* Card themes */
+.featured-article,
+.news-card,
+.add-news-section {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-medium);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+    padding: 24px 20px;
+    margin-bottom: 24px;
+}
+
+.featured-article:hover,
+.news-card:hover {
+    box-shadow: var(--shadow-heavy);
+    border-color: var(--accent-color);
+}
+
+/* Modern button styles */
+.theme-btn,
+.btn,
+button {
+    background: linear-gradient(90deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    color: #fff;
+    border: none;
+    border-radius: calc(var(--radius) - 6px);
+    padding: 10px 22px;
+    font-size: 1rem;
+    font-family: var(--font-family);
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--shadow-light);
+    transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+    outline: none;
+    margin: 6px 0;
+}
+
+.theme-btn:hover,
+.btn:hover,
+button:hover {
+    background: linear-gradient(90deg, var(--accent-color) 0%, var(--primary-color) 100%);
+    box-shadow: var(--shadow-medium);
+    transform: translateY(-2px) scale(1.04);
+}
+
+.theme-btn:active,
+.btn:active,
+button:active {
+    transform: scale(0.97);
+    box-shadow: var(--shadow-light);
+}
+
+/* Footer */
+.footer {
+    background: var(--header-bg);
+    color: #fff;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-light);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    margin: 0 auto 16px auto;
+    padding: 24px 32px;
+    max-width: 1200px;
+    transition: background 0.3s ease;
+}
+
+/* Borders and dividers */
+.featured-article,
+.form-section {
+    border-color: var(--border-color);
+    transition: border-color 0.3s ease;
+}
+
+.form-section {
+    border-bottom-color: var(--border-color);
+}
+
+/* Featured article styling for dark theme */
+body.theme-dark .featured-content {
+    background: rgba(15, 23, 42, 0.98);
+}
+
+/* Guidelines cards */
+body.theme-dark .guideline-card {
+    background-color: #1e293b;
+    color: var(--text-color);
+    border-left-color: var(--accent-color);
+    box-shadow: var(--shadow-medium);
+}
+
+body.theme-dark .guideline-card:hover {
+    box-shadow: var(--shadow-heavy);
+}
+
+/* Success/error messages */
+body.theme-dark .form-message.success {
+    background-color: rgba(20, 83, 45, 0.3);
+    color: #86efac;
+    border-color: #16a34a;
+}
+
+body.theme-dark .form-message.error {
+    background-color: rgba(127, 29, 29, 0.3);
+    color: #fca5a5;
+    border-color: #dc2626;
+}
+
+body.theme-dark .form-message.loading {
+    background-color: rgba(30, 58, 138, 0.3);
+    color: #93c5fd;
+    border-color: #1e40af;
+}
+
+/* Image preview */
+body.theme-dark .image-preview {
+    background-color: #1e293b;
+    border-color: var(--border-color);
+}
+
+/* Smooth transitions for all theme changes */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Reduce transition duration for performance */
+.theme-btn,
+.theme-icon {
+    transition: transform 0.2s ease;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .header, .main-content, .footer {
+        max-width: 98vw;
+        padding: 12px 6vw;
+        margin: 8px auto;
+    }
+    .featured-article, .news-card, .add-news-section {
+        padding: 16px 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 0.97rem;
+    }
+    .header, .main-content, .footer {
+        padding: 8px 2vw;
+        border-radius: 10px;
+    }
+    .featured-article, .news-card, .add-news-section {
+        border-radius: 10px;
+        padding: 10px 2vw;
+    }
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsHub - Latest News</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="theme.css">
+</head>
+<body class="theme-light">
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <a href="index.html" class="logo">📰 NewsHub</a>
+            <nav>
+                <a href="index-theme.html" class="active">News</a>
+                <a href="user-articles.html">My Articles</a>
+                <a href="add-news-user.html">Submit Article</a>
+            </nav>
+        </div>
+        <div class="header-right">
+            <button id="themeToggle" title="Toggle theme">🌙</button>
+            <div class="user-menu hidden" id="userMenuContainer">
+                <span class="user-display" id="userDisplay">User</span>
+                <button id="logoutBtn" class="btn-logout" title="Logout">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Featured News -->
+            <section class="featured">
+                <h2>Featured Story</h2>
+                <article class="featured-article" id="featuredArticle">
+                    <img src="https://via.placeholder.com/1200x400?text=Featured+News" alt="Featured news">
+                    <div class="featured-content">
+                        <span class="category">Technology</span>
+                        <h3>Breaking: New AI Technology Transforms Industry</h3>
+                        <p>Revolutionary advancements in artificial intelligence are changing the landscape of modern technology and business operations worldwide.</p>
+                        <a href="#" class="read-more">Read Full Story →</a>
+                    </div>
+                </article>
+            </section>
+
+            <!-- News Grid -->
+            <section class="news-section">
+                <h2>Latest News</h2>
+                <div class="news-grid" id="newsGrid">
+                    <!-- News articles will be loaded here by JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 NewsHub. All rights reserved. | Stay informed, stay updated.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>

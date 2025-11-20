@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Article - NewsHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="add-news.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="theme-enhanced.css">
+</head>
+<body class="theme-light">
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <a href="index.html" class="logo">📰 NewsHub</a>
+            <nav>
+                <a href="index.html">News</a>
+                <a href="user-articles.html">My Articles</a>
+                <a href="add-news-user.html" class="active">Submit Article</a>
+                <a href="admin.html">Admin Panel</a>
+                <a href="user-login.html">Login</a>
+            </nav>
+        </div>
+        <div class="header-right">
+            <div class="user-menu hidden" id="userMenuContainer">
+                <span class="user-display" id="userDisplay">User</span>
+                <button id="logoutBtn" class="btn-logout" title="Logout">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Not Logged In State -->
+        <section id="notLoggedIn" class="hidden">
+            <div>
+                <h2>📝 Please Login First</h2>
+                <p>You need to be logged in. Admins can submit articles via the Admin Panel.</p>
+                <div>
+                    <a href="user-login.html" class="btn-login-prompt">Login / Sign Up</a>
+                    <a href="index.html" class="btn-login-prompt">Back to News</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- User Logged In But Not Admin -->
+        <section id="userSection" class="hidden">
+            <div style="max-width: 700px; margin: 2rem auto; text-align: center; padding: 2rem;">
+                <div style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); padding: 2rem; border-radius: 12px; border: 2px solid #fcd34d;">
+                    <h2 style="color: #78350f; margin-bottom: 1rem;">⚙️ Admin Feature</h2>
+                    <p style="color: #92400e; margin-bottom: 1.5rem; line-height: 1.6;">
+                        Article submission is restricted to administrators only. 
+                        This ensures consistent quality and editorial standards for NewsHub.
+                    </p>
+                    <div>
+                        <a href="user-articles.html" class="btn-login-prompt" style="background: #3b82f6; margin-right: 1rem;">📰 My Articles</a>
+                        <a href="index.html" class="btn-login-prompt" style="background: #6366f1;">← Back to News</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Logged In State -->
+        <section id="submitSection" class="hidden">
+            <div class="section-header responsive-container">
+                <h2>📤 Submit Article</h2>
+                <a href="user-articles.html" class="btn-new-article">📰 My Articles</a>
+            </div>
+
+            <div style="max-width: 700px; margin: 2rem auto;">
+                <form id="submitArticleForm">
+                    <div class="form-group">
+                        <label for="articleTitle">Article Title *</label>
+                        <input 
+                            type="text" 
+                            id="articleTitle" 
+                            required 
+                            placeholder="Enter article title"
+                            maxlength="200"
+                        >
+                        <div class="char-count"><span id="titleCount">0</span>/200</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="articleCategory">Category *</label>
+                        <select id="articleCategory" required>
+                            <option value="">Select a category</option>
+                            <option value="tech">Technology</option>
+                            <option value="business">Business</option>
+                            <option value="sports">Sports</option>
+                            <option value="health">Health</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="articleDescription">Article Description *</label>
+                        <textarea 
+                            id="articleDescription" 
+                            required 
+                            placeholder="Write your article description (minimum 50 characters)"
+                            rows="8"
+                            maxlength="2000"
+                        ></textarea>
+                        <div class="char-count"><span id="descCount">0</span>/2000</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="articleImage">Featured Image URL</label>
+                        <input 
+                            type="url" 
+                            id="articleImage" 
+                            placeholder="https://example.com/image.jpg"
+                        >
+                    </div>
+
+                    <div id="submitMessage" class="form-message"></div>
+
+                    <div style="display: flex; gap: 1rem;">
+                        <button type="submit" class="btn-save" style="flex: 1;">✍️ Submit Article</button>
+                        <a href="user-articles.html" class="btn-cancel" style="flex: 1; text-align: center; line-height: 2.5;">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 NewsHub. All rights reserved.</p>
+    </footer>
+
+    <script src="theme.js"></script>
+    <script src="add-news-user.js"></script>
+</body>
+</html>

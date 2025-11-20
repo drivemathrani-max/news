@@ -1,0 +1,111 @@
+/* Light Theme Enhancements */
+
+/* Enhanced Light Theme Styling */
+body.theme-light {
+    background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+}
+
+body.theme-light .main-content {
+    background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%);
+}
+
+body.theme-light .featured-article {
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+}
+
+body.theme-light .news-card {
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+body.theme-light .news-card:hover {
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+
+body.theme-light .add-news-container {
+    box-shadow: 0 10px 40px rgba(15, 23, 42, 0.1);
+}
+
+body.theme-light .add-news-page {
+    background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+}
+
+body.theme-light .featured-content h3 {
+    color: #0f172a;
+}
+
+body.theme-light .news-card h4 {
+    color: #0f172a;
+}
+
+body.theme-light .form-group input:focus,
+body.theme-light .form-group select:focus,
+body.theme-light .form-group textarea:focus {
+    box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.1);
+}
+
+body.theme-light .guidelines-section {
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.08);
+}
+
+body.theme-light .category {
+    box-shadow: 0 2px 8px rgba(220, 38, 38, 0.2);
+}
+
+/* Smooth scrollbar for dark theme */
+body.theme-dark::-webkit-scrollbar {
+    width: 10px;
+}
+
+body.theme-dark::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+body.theme-dark::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 5px;
+}
+
+body.theme-dark::-webkit-scrollbar-thumb:hover {
+    background: #ff6b6b;
+}
+
+/* Light theme scrollbar */
+body.theme-light::-webkit-scrollbar {
+    width: 10px;
+}
+
+body.theme-light::-webkit-scrollbar-track {
+    background: #f9fafb;
+}
+
+body.theme-light::-webkit-scrollbar-thumb {
+    background: #e5e7eb;
+    border-radius: 5px;
+}
+
+body.theme-light::-webkit-scrollbar-thumb:hover {
+    background: #dc2626;
+}
+
+body.theme-dark .upload-icon {
+    font-size: 32px;
+    filter: drop-shadow(0 0 8px rgba(255, 107, 107, 0.4));
+}
+
+body.theme-dark .upload-prompt p {
+    color: #f1f5f9;
+}
+
+body.theme-dark .upload-prompt small {
+    color: #cbd5e1;
+}
+
+body.theme-dark ::selection {
+    background: rgba(255, 107, 107, 0.3);
+    color: #f1f5f9;
+}
+
+body.theme-light ::selection {
+    background: rgba(220, 38, 38, 0.2);
+    color: #0f172a;
+}
